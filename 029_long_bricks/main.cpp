@@ -23,6 +23,7 @@ inline void YesNo(bool ok) {
   cout << (ok ? "Yes\n" : "No\n");
 }
 
+// 区間変更・区間最大値取得
 ll op(ll a, ll b) { return max(a, b); }
 ll e() { return -INF; }
 
