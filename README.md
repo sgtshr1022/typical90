@@ -31,7 +31,7 @@
 - [x] [018 Statue of Chokudai（★3）] https://atcoder.jp/contests/typical90/tasks/typical90_r 
 - [x] [020 Log Inequality（★3）] https://atcoder.jp/contests/typical90/tasks/typical90_t 
 - [x] [032 AtCoder Ekiden（★3）] https://atcoder.jp/contests/typical90/tasks/typical90_af 
-- [ ] [038 Large LCM（★3）] https://atcoder.jp/contests/typical90/tasks/typical90_al 
+- [x] [038 Large LCM（★3）] https://atcoder.jp/contests/typical90/tasks/typical90_al 
 - [ ] [044 Shift and Swapping（★3）] https://atcoder.jp/contests/typical90/tasks/typical90_ar 
 - [ ] [046 I Love 46（★3）] https://atcoder.jp/contests/typical90/tasks/typical90_at 
 - [ ] [048 I will not drop out（★3）] https://atcoder.jp/contests/typical90/tasks/typical90_av 
