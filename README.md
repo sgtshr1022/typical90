@@ -32,7 +32,7 @@
 - [x] [020 Log Inequality（★3）] https://atcoder.jp/contests/typical90/tasks/typical90_t 
 - [x] [032 AtCoder Ekiden（★3）] https://atcoder.jp/contests/typical90/tasks/typical90_af 
 - [x] [038 Large LCM（★3）] https://atcoder.jp/contests/typical90/tasks/typical90_al 
-- [ ] [044 Shift and Swapping（★3）] https://atcoder.jp/contests/typical90/tasks/typical90_ar 
+- [x] [044 Shift and Swapping（★3）] https://atcoder.jp/contests/typical90/tasks/typical90_ar 
 - [ ] [046 I Love 46（★3）] https://atcoder.jp/contests/typical90/tasks/typical90_at 
 - [ ] [048 I will not drop out（★3）] https://atcoder.jp/contests/typical90/tasks/typical90_av 
 - [ ] [050 Stair Jump（★3）] https://atcoder.jp/contests/typical90/tasks/typical90_ax 
